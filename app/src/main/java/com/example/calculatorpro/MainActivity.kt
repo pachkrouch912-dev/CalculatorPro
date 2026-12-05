@@ -139,7 +139,7 @@ class MainActivity : Activity() {
                 android.text.InputType.TYPE_NUMBER_FLAG_DECIMAL
             background = shape(panel, 12)
             setPadding(14, 12, 14, 12)
-            singleLine = true
+            isSingleLine = true
         }
 
     private fun addResult(value: String) {
